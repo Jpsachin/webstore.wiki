@@ -1,5 +1,5 @@
 
-***References
+# References
 Welcome to the web-store wiki!
 # **For front end**
 1. [w3schools](https://www.w3schools.com/)
